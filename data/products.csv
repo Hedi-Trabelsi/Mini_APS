@@ -1,0 +1,11 @@
+product_id,product_name,unit_cost,hours_per_unit
+VELO-CITY,Velo de ville,180.50,1.5
+VELO-VTT,Velo tout terrain,265.00,2.0
+VELO-ROUTE,Velo de route,310.75,2.5
+VELO-ELEC,Velo electrique,520.00,3.5
+VELO-PLIANT,Velo pliant,210.00,1.8
+CADRE-ALU,Cadre aluminium,45.00,0.8
+ROUE-26,Roue 26 pouces,22.50,0.3
+ROUE-28,Roue 28 pouces,24.00,0.3
+GUIDON-STD,Guidon standard,12.00,0.2
+SELLE-CONF,Selle confort,15.50,0.2
